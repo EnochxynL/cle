@@ -87,3 +87,7 @@ These are useful if you have especially powerful mobs walking around the Overwor
 - If reputation caps are enabled, commands for testing them will be available.
 
 Fun fact: *"Clé" is French for "wrench"*. (I don't speak French, but I thought it would make for a good name)
+
+___
+Need a server? Consider Shockbyte!
+[![Shockbyte](https://raw.githubusercontent.com/Partonetrain/Sponsors/refs/heads/main/Shockbyte/shockbyte-banner-train_6.png)](https://shockbyte.com/partner/partonetrain)

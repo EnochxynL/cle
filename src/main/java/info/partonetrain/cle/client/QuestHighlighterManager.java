@@ -18,7 +18,7 @@ public class QuestHighlighterManager {
     private static int cooldown = MAX_COOLDOWN;
     private static List<UUID> questObjectives = new ArrayList<>();
 
-    //reevaluate only every (config) ticks in the overworld
+    //reevaluate only every MAX_COOLDOWN ticks in the overworld
     public static boolean tickCooldown(){
         if(!CleConfig.QUEST_HIGHLIGHTING.get()){
             return false;

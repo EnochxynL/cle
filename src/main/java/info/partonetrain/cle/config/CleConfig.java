@@ -66,8 +66,7 @@ public class CleConfig {
     public static ModConfigSpec.BooleanValue SIMPLE_HARVEST_NON_PLAYERS;
     //ftbchunks
     public static ModConfigSpec.BooleanValue DISALLOW_CLAIMING_VILLAGE;
-    //jei
-    //public static ModConfigSpec.BooleanValue JEI_ENABLED;
+    public static ModConfigSpec.BooleanValue ONE_OF_US_EXCEPTION;
 
     static {
         BUILDER = new ModConfigSpec.Builder();
@@ -389,7 +388,11 @@ public class CleConfig {
         BUILDER.push("FTB Chunks");
 
         DISALLOW_CLAIMING_VILLAGE = BUILDER.comment("If true, you will not be allowed to claim chunks in a millage that is not controlled by you")
+                .comment("An exception to this is if the below One Of Us Exception option is enabled")
                 .define("Disallow Claiming Village", false);
+
+        ONE_OF_US_EXCEPTION = BUILDER.comment("If true, you will be allowed to claim chunks in uncontrolled millages if you have the One Of Us reputation with them")
+                .define("One Of Us Exception", true);
 
         BUILDER.pop();
 
